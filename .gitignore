@@ -1,0 +1,6 @@
+out/
+dados_teste/
+*.class
+.idea/
+*.iml
+.vscode/
